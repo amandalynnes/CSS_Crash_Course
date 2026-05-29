@@ -1,0 +1,27 @@
+.text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: justify;
+}
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 25px;
+  line-height: 1.5;
+  text-align: justify;
+}
+#Home {
+  color: rgb(100, 219, 237);
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+#Info {
+  color: #f72525a9;
+  background-color: #e0e0e0;
+  padding: 20px;
+}
+#Footer {
+  color: #f57c31;
+  background-color: #d0d0d0;
+  padding: 20px;
+}
